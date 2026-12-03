@@ -1,42 +1,67 @@
-# Mohan Babu Portfolio
+# Mohan Babu — Full-Stack Software Developer
 
-A responsive, statically deployable portfolio for Mohan Babu, Full-Stack Software Developer. It presents professional experience, engineering projects, technical skills, education, research, and contact information.
+I build practical full-stack applications with a strong focus on backend engineering, API design, and database-driven systems.
+
+**Live portfolio:** [mohanbabu-portfolio.vercel.app](https://mohanbabu-portfolio.vercel.app/) · **GitHub:** [CodeWithMB](https://github.com/CodeWithMB)
+
+![Mohan Babu](public/images/mohanbabu.jpeg)
+
+## About
+
+I’m an early-career software engineer based in Bengaluru, India. I’m currently contributing to a disaster management platform at AdeptView while building developer tools and full-stack applications with TypeScript, Node.js, React, Express.js, and PostgreSQL.
+
+## Featured Projects
+
+### RouteLens
+
+An open-source VS Code extension under development for Express.js route discovery and AST-based source analysis. RouteLens maps routes to controllers and helps inspect JWT/RBAC middleware. [View the repository](https://github.com/CodeWithMB/routelens-vscode).
+
+### AI-Powered Recruitment Management System
+
+A full-stack recruitment application with recruiter and administrator dashboards for hiring workflows. It includes a Multer and Cloudinary resume-upload pipeline and AI-assisted resume analysis and candidate-job matching. The application uses MongoDB; no public repository link is currently available.
+
+## Technical Skills
+
+- **Languages:** JavaScript, TypeScript, Python, C, C++
+- **Frontend:** React.js, HTML5, CSS3, Sass (SCSS), Tailwind CSS, Redux Toolkit
+- **Backend:** Node.js, Express.js, REST API development
+- **Databases and ORM:** PostgreSQL, MongoDB, Prisma ORM
+- **Tools and infrastructure:** Git, GitHub, Postman, Visual Studio Code, VS Code Extension API, Docker, Linux
+- **AI-assisted development:** GitHub Copilot, ChatGPT
+- **Authentication and security:** JWT, Role-Based Access Control (RBAC)
+
+## Professional Experience
+
+**Software Developer Intern · AdeptView**<br>
+September 2026 – Present · Chennai, India
+
+Contributing to Safety-Net, a disaster management platform for incident reporting, coordination, and emergency response workflows. My work includes backend APIs, relational data modelling and migrations with PostgreSQL and Prisma ORM, authentication and RBAC, debugging, and frontend API integration.
+
+## Research
+
+**Multi-Modal Temporal Intrusion Detection Using YOLOv9 and Audio-Visual Sensor Fusion**<br>
+Co-authored research published in the *International Research Journal of Modernization in Engineering, Technology and Science (IRJMETS)*, April 2025.
+
+## Education
+
+**SRM Institute of Science and Technology**<br>
+B.Tech — Computer Science and Engineering · Ramapuram, Chennai<br>
+September 2022 – May 2026 · **CGPA: 8.73 / 10**
+
+## Contact
+
+- Email: [mohan243200s@gmail.com](mailto:mohan243200s@gmail.com)
+- Phone: [+91 8610918331](tel:+918610918331)
+- Location: Bengaluru, India
+- GitHub: [github.com/CodeWithMB](https://github.com/CodeWithMB)
+
+LinkedIn is omitted because a verified profile URL has not been supplied.
 
 ## Technology Stack
 
-- React 19 and TypeScript
-- Vite 6
-- Tailwind CSS 4 through its Vite plugin, with a custom CSS design system
-- Lucide React and react-icons
-- Vitest 5, jsdom, and React Testing Library
+React 19 · TypeScript · Vite 6 · Tailwind CSS 4 · Lucide React · react-icons · Vitest · React Testing Library
 
-## Portfolio Sections
-
-- Hero with profile photo, availability, resume download, and technology signature
-- AdeptView internship experience
-- RouteLens and recruitment project showcases with illustrative interface previews
-- Interactive technology icon gallery
-- Education and research publication
-- Contact actions and footer
-
-## Project Structure
-
-```text
-public/
-	favicon.png
-	images/mohanbabu.jpeg
-	resume.pdf
-src/
-	components/       Shared navigation, cards, icons, mockups, modal, and footer
-	data/             Editable profile, experience, project, skill, and education data
-	hooks/            Active-section navigation
-	sections/         Hero, experience, projects, skills, background, and contact
-	utils/            Browser utilities
-	App.tsx           Page composition and optional canonical URL
-	index.css         Theme tokens, responsive layout, and component styles
-	types.ts          Shared TypeScript data types
-	App.test.tsx      Component and interaction tests
-```
+The RouteLens and recruitment interface previews in the portfolio are illustrative React/CSS mockups, not screenshots of deployed products.
 
 ## Run Locally
 
@@ -47,26 +72,11 @@ npm install
 npm run dev
 ```
 
-## Test and Build
+Run the component tests and production build with:
 
 ```sh
 npm test
 npm run build
 ```
 
-## Portfolio Content and Assets
-
-- Update name, contact details, social links, and asset paths in `src/data/profile.ts`.
-- LinkedIn is intentionally unset. Set `linkedinUrl` to the verified profile URL before displaying that link.
-- Edit internship information in `src/data/experience.ts`.
-- Update project descriptions, highlights, technology stacks, repository links, and preview assets in `src/data/projects.ts`. Project layouts alternate automatically. Add a new preview kind in `src/components/ProjectVisual.tsx` and implement its mockup component.
-- Update education and publication details in `src/data/education.ts`.
-- Update the icon gallery in `src/data/skills.ts` and technology icon metadata in `src/data/technologies.ts`.
-- The RouteLens and recruitment interfaces are illustrative React/CSS mockups, not screenshots of deployed products.
-- `public/images/mohanbabu.jpeg`, `public/resume.pdf`, and `public/favicon.png` are included public portfolio assets. Replace each asset at the same path to update it. The resume is intentionally included as the downloadable portfolio resume.
-- Add project screenshots under `public/projects/`, then add their root-relative paths to a project's `screenshots` array. The preview dialog supports future screenshots and local demo video URLs.
-- Set `VITE_SITE_URL` at build time to configure a canonical URL once a deployment domain is available. No domain is assumed.
-
-## Deployment
-
-Run `npm run build` and publish the generated `dist/` directory to a static host. Configure Vite's base path if the site will be served from a subdirectory. Provide `VITE_SITE_URL` at build time when a canonical domain is known.
+The build output is written to `dist/`. The public profile photo, resume, and favicon are in `public/`. Portfolio data is maintained in `src/data/`; project preview components are in `src/components/`.
